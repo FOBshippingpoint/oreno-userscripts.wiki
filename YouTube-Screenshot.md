@@ -2,7 +2,7 @@
 
 1. Goto YouTube video page. (with url ~/watch*)
 2. Pause video at where you want to save video screenshot. (You can do this while playing, too)
-3. Copy/Download screenshot
+3. Copy/Download video screenshot
   - To copy
     - press `s` to save image to clipboard. (if your browser support, in Firefox this will open new tab with image for you to copy/download manually)
     - click on `Camera`
