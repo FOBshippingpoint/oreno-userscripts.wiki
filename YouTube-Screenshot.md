@@ -1,3 +1,6 @@
+# Userscript
+<https://raw.githubusercontent.com/FOBshippingpoint/oreno-userscripts/main/youtube-screenshot/youtube_screenshot.user.js>
+
 # How to use
 
 1. Goto YouTube video page. (with url ~/watch*)
